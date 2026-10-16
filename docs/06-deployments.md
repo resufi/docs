@@ -36,6 +36,33 @@ except Solana (currently devnet).
 | Middle (mlNVDA) | `0x9de2b4325A0ADE2AFb399F73D7e3C4DC5142E660` |
 | Senior (srNVDA) | `0x21df86a36e3Cbe48f39B228C17696D0e6F872563` |
 
+### Base — one-click profiles & index (convenience wrappers)
+
+See [Baskets & zap](08-baskets-and-zap.md). Each profile wraps one vault; the
+index holds Senior across both stocks. Blends are Junior / Middle / Senior.
+
+**NVDA profiles** (SingleAssetBasket over the NVDA vault)
+
+| Profile | Blend | Address |
+|---|---|---|
+| Conservative | 10 / 20 / 70 | `0x2Af7f66C3F00111A51F7B50161a66fF4242d9357` |
+| Balanced | 20 / 30 / 50 | `0x7cfcc8fc421D54b1Af2D224C14e929521f63B6A6` |
+| Aggressive | 50 / 30 / 20 | `0xfFF07484455d76af25Af163F3388Fea0b9E00e44` |
+
+**MSFT profiles** (SingleAssetBasket over the MSFT vault)
+
+| Profile | Blend | Address |
+|---|---|---|
+| Conservative | 10 / 20 / 70 | `0xF316FF86000eae8808cEF565b24db1fdC2b70E33` |
+| Balanced | 20 / 30 / 50 | `0xDc34F79b53f3b2b270A6208C35400435CE7cde43` |
+| Aggressive | 50 / 30 / 20 | `0x22744563380F77EbCB4941626c16165f0446A5D5` |
+
+**Shield Index** (IndexBasket · Senior across MSFT + NVDA · `rSHLD`)
+
+| Role | Address |
+|---|---|
+| Index | `0x5BFfd03ab2EFf2905b846697A18e7173Af1d3aA7` |
+
 ## Arbitrum One — WETH (coupon model)
 
 weights 35 / 35 / 30 · coupons Senior 6% / Middle 10%

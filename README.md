@@ -44,6 +44,7 @@ before it reaches Senior.
 | 05 | [**Chains**](docs/05-chains.md) | The 7 chains, their assets, and which model each uses |
 | 06 | [**Deployments**](docs/06-deployments.md) | Contract addresses, per chain |
 | 07 | [**Limits**](docs/07-limits.md) | What the protocol does **not** do — read this one |
+| 08 | [**Baskets & zap**](docs/08-baskets-and-zap.md) | One-click profiles, index baskets, and paying with USDC |
 
 ## At a glance
 
@@ -52,6 +53,7 @@ before it reaches Senior.
 - **One framework, any asset** — the same engine tranches a tokenized stock, a staking token, or ETH; even an asset that yields nothing.
 - **Immutable mandates** — each pool's rules are set at deployment and never change. A different calibration is a different pool.
 - **Verifiable on-chain** — contracts are deployed on mainnet and open to inspect; see [Deployments](docs/06-deployments.md).
+- **One-click and USDC-in** — optional [baskets](docs/08-baskets-and-zap.md) blend the tiers into a single token, and a zap lets you deposit straight from USDC.
 
 > **Note.** This repository is documentation only. For the honest list of what the
 > protocol does **not** protect against, read [Limits](docs/07-limits.md) before

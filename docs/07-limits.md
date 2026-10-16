@@ -80,6 +80,25 @@ anyone buy Senior. Revenue plans are in [Economics & token](04-economics-and-tok
   depositor's departure but doesn't forbid it; locking capital under active
   obligations is ahead.
 
+## Baskets exit in kind, not in cash
+
+A [one-click profile or index basket](08-baskets-and-zap.md) gives back the
+underlying **tier tokens** when you redeem, pro-rata — not cash and not the asset
+you put in. From there you still withdraw each vault on its own exit window, or
+sell the tokens on a secondary market. The basket makes entry one click; it does
+not shorten the vault's exit window or guarantee a buyer for the tier tokens.
+
+## A zap is a market trade with slippage
+
+Paying with USDC routes a swap through an external aggregator
+([LI.FI](08-baskets-and-zap.md)) into the pool's real asset. Two things follow.
+First, the tokenized stocks cannot be minted by retail — a zap buys them on a DEX,
+so a large zap moves the price against you on a thin order book; the quoted
+minimum-received is your only protection there. Second, the zap depends on that
+external service and the DEX liquidity existing — if either is unavailable, you
+can still deposit the pool's asset directly. The vault itself never swaps and
+takes on none of this risk.
+
 ## Why we write all this
 
 Because Senior is protected by arithmetic, not by our word — and the only way to

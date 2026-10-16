@@ -85,6 +85,15 @@ window — is set at deployment and **never changes**. A different risk profile 
 **different pool**, not an edit to this one. That is what lets Senior be protected
 by arithmetic rather than by a manager who could change the rules.
 
+## One decision instead of three
+
+The three tier tokens are the honest primitive, but you don't have to assemble
+them yourself. Optional wrappers blend them into a single token — a **one-click
+profile** (a fixed mix of one asset's tiers) or an **index basket** (one tier
+across several assets) — and a **zap** lets you start from USDC. They sit on top
+of the pools and change none of the above. See
+[Baskets & zap](08-baskets-and-zap.md).
+
 ---
 
 ← [Overview](01-overview.md) · [Back to index](../README.md) · Next: [Math →](03-math.md)
